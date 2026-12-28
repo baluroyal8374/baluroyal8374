@@ -4,7 +4,7 @@
 
 I have 5+ years of experience in software testing, including 3+ years building test automation with Playwright. I have tested financial, government and SaaS applications across UI, API and database layers.
 
-I also have 2 years of backend development experience with Java and Spring Boot, including reactive programming with Spring WebFlux.
+I also have 2 years of hands-on backend development with Java and Spring Boot, including a self-directed project and reactive programming with Spring WebFlux.
 
 [LinkedIn](https://www.linkedin.com/in/balaji-p-8b4463b7) · [Email](mailto:Balaji.td@outlook.com)
 
@@ -30,6 +30,7 @@ I also have 2 years of backend development experience with Java and Spring Boot,
 ## Experience
 
 - **Senior Consultant**, Narayanadri Technology Solutions (Nov 2026 – Present): developing the Placewise SaaS product and the company website and HR portal
+- **Career break and personal project** (Apr 2025 – Oct 2026): own project in Java and Spring Boot
 - **Senior QA Automation Engineer / BA**, Invensis Technologies
 - **QA Automation Engineer**, IDC Technologies
 - **Software QA Tester**, Adtech Solution
