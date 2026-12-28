@@ -21,13 +21,15 @@ I also have 2 years of backend development experience with Java and Spring Boot,
 
 ## Projects
 
+**Placewise** (in development): SaaS job-readiness and placement platform for colleges, with student skill tests, readiness scores, mock interviews and placement drives. Java 21, Spring Boot WebFlux, R2DBC, MySQL, React.
+
 **Narayanadri Technology Solutions**: website and HR portal for a software and training company, covering attendance, leave, payroll and certificates. Java 21, Spring Boot (WebFlux, Security, R2DBC), MySQL, JavaScript. [Live site](https://narayanadritechnology.com)
 
 **[My-Portfolio](https://github.com/baluroyal8374/My-Portfolio)**: my portfolio site. Next.js, React, TypeScript.
 
 ## Experience
 
-- **Senior Consultant**, Narayanadri Technology Solutions
+- **Senior Consultant**, Narayanadri Technology Solutions (Nov 2026 – Present): developing the Placewise SaaS product and the company website and HR portal
 - **Senior QA Automation Engineer / BA**, Invensis Technologies
 - **QA Automation Engineer**, IDC Technologies
 - **Software QA Tester**, Adtech Solution
