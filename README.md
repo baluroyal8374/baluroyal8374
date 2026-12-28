@@ -1,6 +1,6 @@
 # Hi, I'm Balaji 👋
 
-**QA Automation Engineer | Playwright, JavaScript, TypeScript | Bengaluru, India**
+**Senior Consultant | Playwright, JavaScript, TypeScript | Bengaluru, India**
 
 I have 5+ years of experience in software testing, including 3+ years building test automation with Playwright. I have tested financial, government and SaaS applications across UI, API and database layers.
 
